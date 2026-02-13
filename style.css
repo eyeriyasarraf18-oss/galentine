@@ -1,0 +1,70 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    font-family: 'Georgia', serif;
+}
+
+.main-container {
+    width: 100%;
+    height: 100vh;
+    /* Pastel Pink and Cream Gradient */
+    background: linear-gradient(135deg, #FFDEE9 0%, #B5FFFC 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    color: #5D5D5D;
+}
+
+/* Background Illustration Placeholder (Watercolor effect) */
+.main-container::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-image: url('data:image/svg+xml;base64,...'); /* Replace with a real watercolor heart image URL */
+    opacity: 0.2;
+}
+
+.content {
+    text-align: center;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.6);
+    padding: 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.cursive-title {
+    font-family: 'Brush Script MT', cursive;
+    font-size: 4rem;
+    color: #FF6B6B;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+.note {
+    font-size: 1.2rem;
+    max-width: 500px;
+    margin: 0 auto 30px auto;
+    line-height: 1.6;
+}
+
+.play-button {
+    background-color: #FF6B6B;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 50px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.play-button:hover {
+    background-color: #ff4747;
+    transform: scale(1.05);
+}

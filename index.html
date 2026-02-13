@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Bestie | Galentine's</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="bgMusic" loop>
+        <source src="song.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="main-container">
+        <div class="lights"></div>
+        <div class="polaroid-frame"></div>
+        
+        <div class="content">
+            <h1 class="cursive-title">You will always be my girl</h1>
+            <p class="note">
+                To the one who makes life brighter, happier, and filled with laughter. 
+                Thank you for being the best friend I could ever ask for. 
+                Happy Galentine's Day! ✨
+            </p>
+            <button id="playBtn" class="play-button">Click for Magic 💖</button>
+        </div>
+    </div>
+
+    <script>
+        const audio = document.getElementById('bgMusic');
+        const playBtn = document.getElementById('playBtn');
+
+        playBtn.addEventListener('click', () => {
+            if (audio.paused) {
+                audio.play();
+                playBtn.innerText = "Playing 🎵";
+            } else {
+                audio.pause();
+                playBtn.innerText = "Click for Magic 💖";
+            }
+        });
+    </script>
+</body>
+</html>
